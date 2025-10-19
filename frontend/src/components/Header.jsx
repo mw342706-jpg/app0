@@ -52,7 +52,7 @@ const Header = ({ cartCount = 0, onSearch, isAuthenticated, onLogout }) => {
 
           {/* Center: Logo */}
           <Link to="/" className="absolute left-1/2 transform -translate-x-1/2">
-            <h1 className="text-2xl font-serif tracking-wider">MINNA</h1>
+            <h1 className="text-2xl font-serif tracking-wider">FASTIVO</h1>
           </Link>
 
           {/* Right: Icons */}
