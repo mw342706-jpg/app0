@@ -41,7 +41,7 @@ const CheckoutPage = () => {
     setTimeout(() => {
       toast({
         title: "Order Placed Successfully!",
-        description: "Your order has been confirmed. Thank you for shopping with MINNA!",
+        description: "Your order has been confirmed. Thank you for shopping with FASTIVO!",
       });
       clearCart();
       setIsProcessing(false);
