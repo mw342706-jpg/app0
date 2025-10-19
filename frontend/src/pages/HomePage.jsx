@@ -28,7 +28,7 @@ const HomePage = () => {
       <div className="pt-16">
         <div className="w-full h-[60vh] bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center relative overflow-hidden">
           <div className="text-center z-10">
-            <h1 className="text-6xl md:text-8xl font-serif tracking-wider mb-4">MINNA</h1>
+            <h1 className="text-6xl md:text-8xl font-serif tracking-wider mb-4">FASTIVO</h1>
             <p className="text-lg md:text-xl text-gray-600 mb-8">Discover Trendy Fashion</p>
             <Link to="/all-products">
               <Button size="lg" className="bg-black text-white hover:bg-gray-800 px-8 py-6 text-lg">
