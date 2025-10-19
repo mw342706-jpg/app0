@@ -48,7 +48,7 @@ const LoginPage = ({ onLogin }) => {
   return (
     <div className="min-h-screen pt-20 pb-16 flex items-center justify-center bg-gray-50">
       <div className="w-full max-w-md p-8 bg-white rounded-lg shadow-lg">
-        <h1 className="text-3xl font-serif text-center mb-6">MINNA</h1>
+        <h1 className="text-3xl font-serif text-center mb-6">FASTIVO</h1>
 
         <Tabs defaultValue="login" className="w-full">
           <TabsList className="grid w-full grid-cols-2">
