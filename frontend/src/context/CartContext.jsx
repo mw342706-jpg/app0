@@ -15,7 +15,7 @@ export const CartProvider = ({ children }) => {
 
   // Load cart from localStorage on mount
   useEffect(() => {
-    const savedCart = localStorage.getItem('minna-cart');
+    const savedCart = localStorage.getItem('fastivo-cart');
     if (savedCart) {
       setCart(JSON.parse(savedCart));
     }
@@ -23,7 +23,7 @@ export const CartProvider = ({ children }) => {
 
   // Save cart to localStorage whenever it changes
   useEffect(() => {
-    localStorage.setItem('minna-cart', JSON.stringify(cart));
+    localStorage.setItem('fastivo-cart', JSON.stringify(cart));
   }, [cart]);
 
   const addToCart = (product, quantity = 1, size = 'M', color = null) => {
